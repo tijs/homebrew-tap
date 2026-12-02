@@ -1,8 +1,8 @@
 class Mei < Formula
   desc "Native Apple-Silicon Swift/MLX OpenAI-compatible local inference server"
   homepage "https://github.com/tijs/mei"
-  url "https://github.com/tijs/mei/releases/download/v0.20.0/mei-0.20.0-macos-arm64.tar.gz"
-  sha256 "c06fe5e9cfb266d64b75fd423749fec84a1eb4fced026cded31c88cae96a9d8a"
+  url "https://github.com/tijs/mei/releases/download/v0.21.0/mei-0.21.0-macos-arm64.tar.gz"
+  sha256 "f9e558d8babd0b42b133e64ff8aef1614d95821870435e9905a9d46e2698280f"
   license "MIT"
 
   depends_on arch: :arm64
@@ -15,6 +15,7 @@ class Mei < Formula
   def install
     libexec.install "bin/mei", "bin/mlx.metallib"
     libexec.install "bin/mlx.metallib.provenance" if File.exist?("bin/mlx.metallib.provenance")
+    doc.install "NOTICE.md", "THIRD-PARTY-NOTICES.md", "Package.resolved"
     (bin/"mei").write_env_script libexec/"mei",
       MLXPRESS_MLX_METALLIB: libexec/"mlx.metallib"
   end
