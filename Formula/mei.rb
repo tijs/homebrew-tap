@@ -1,8 +1,8 @@
 class Mei < Formula
   desc "Native Apple-Silicon Swift/MLX OpenAI-compatible local inference server"
   homepage "https://github.com/tijs/mei"
-  url "https://github.com/tijs/mei/releases/download/v0.25.0/mei-0.25.0-macos-arm64.tar.gz"
-  sha256 "84ccda205d2e858494026da4cf5f83e5149217a2d528b9952f3db836a3f0a060"
+  url "https://github.com/tijs/mei/releases/download/v0.26.0/mei-0.26.0-macos-arm64.tar.gz"
+  sha256 "51d9ed4d952bba380e087632c2d4a57a70c336e486fc661896e039925a2b75db"
   license "MIT"
 
   depends_on arch: :arm64
@@ -22,13 +22,13 @@ class Mei < Formula
 
   def caveats
     <<~EOS
-      mei is a local inference server. It does not bundle model weights; stage
-      MLX checkpoints locally and point the server at them:
+      Mei is a local inference server. Run setup to choose a model and see
+      its download command. After saving your selection, start Mei:
 
-        mei --model-dir <dir> --served-model-id <id>
+        mei setup
+        mei
 
-      See https://github.com/tijs/mei#readme for details on provisioning the
-      Metal library and model lineup.
+      See https://mei.computer/ for models and setup help.
     EOS
   end
 
