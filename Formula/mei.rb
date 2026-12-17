@@ -1,8 +1,8 @@
 class Mei < Formula
   desc "Native Apple-Silicon Swift/MLX OpenAI-compatible local inference server"
   homepage "https://github.com/tijs/mei"
-  url "https://github.com/tijs/mei/releases/download/v1.1.13/mei-1.1.13-macos-arm64.tar.gz"
-  sha256 "1a86cb2bf04624c26a96f819164a646fb3fbde753976c65357b7dd85f1f1dfe5"
+  url "https://github.com/tijs/mei/releases/download/v1.1.14/mei-1.1.14-macos-arm64.tar.gz"
+  sha256 "d9f30eaaa2aaa0cbfd8caf49562cf604dcc0393c739583340de9f3f02a5dbf09"
   license "MIT"
 
   depends_on arch: :arm64
