@@ -1,6 +1,6 @@
 cask "kiem" do
-  version "0.4.1"
-  sha256 "8811043aa644d5152bc61bdfebb736c3eb53a3009a112df34219b470a27f0d59"
+  version "0.4.3"
+  sha256 "cd05a70dc4e8d679963818c681dd8ad6251bd50cd7eb313412a7289b7738b050"
 
   url "https://github.com/tijs/kiem/releases/download/v#{version}/Kiem-#{version}.dmg"
   name "Kiem"
@@ -10,4 +10,5 @@ cask "kiem" do
   depends_on macos: :tahoe
 
   app "Kiem.app"
+  binary "#{appdir}/Kiem.app/Contents/Resources/kiem"
 end
