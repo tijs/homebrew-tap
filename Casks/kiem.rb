@@ -1,6 +1,6 @@
 cask "kiem" do
-  version "0.4.3"
-  sha256 "cd05a70dc4e8d679963818c681dd8ad6251bd50cd7eb313412a7289b7738b050"
+  version "0.4.4"
+  sha256 "28293b7e5314a8e08a28baf698faafb70506a3c9699f45a0fdcbdf076a17bdda"
 
   url "https://github.com/tijs/kiem/releases/download/v#{version}/Kiem-#{version}.dmg"
   name "Kiem"
